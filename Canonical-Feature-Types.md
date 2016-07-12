@@ -13,6 +13,7 @@ natural area
 park  
 recreation area  
 scenic trail  
+state trust land  
 waterfowl production area  
 wilderness area  
 wildlife refuge  
