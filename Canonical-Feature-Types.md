@@ -10,6 +10,7 @@ grassland
 historic site    
 monument  
 natural area  
+open space  
 park  
 preserve  
 recreation area  
