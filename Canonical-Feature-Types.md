@@ -10,13 +10,13 @@ national recreation area
 national wildlife refuge  
 national wildlife management area
 natural area    
-other  
+other/unknown    
    
 STATE
 
 forest reserve  
 natural area  
-other  
+other/unknown    
 state park  
 state forest  
 state historic site  
