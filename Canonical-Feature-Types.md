@@ -1,8 +1,11 @@
 FEDERAL   
+
+fish hatchery  
 forest reserve  
 international boundary region    
 military installation  
 national conservation area  
+national grassland  
 national historic site    
 national monument  
 national park  
@@ -11,8 +14,6 @@ national wildlife refuge
 national wildlife management area
 natural area    
 other  
-scenic trail  
-unknown  
    
 STATE
 
@@ -23,5 +24,4 @@ state park
 state forest  
 state historic site  
 state wildlife refuge  
-state wildlife management area  
-unknown    
+state wildlife management area    
