@@ -12,6 +12,7 @@ monument
 natural area  
 park  
 recreation area  
+scenic trail  
 wilderness area  
 wildlife refuge  
 wildlife management area
