@@ -1,17 +1,21 @@
 FEDERAL 
-
+forest reserve  
 international boundary region    
 military installation  
+national conservation area  
 national historic site    
 national monument  
 national park  
 national recreation area  
 national wildlife refuge  
-national wildlife management area  
+national wildlife management area
+natural area    
 other  
    
 STATE
 
+forest reserve  
+natural area  
 other  
 state park  
 state forest  
