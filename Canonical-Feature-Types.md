@@ -8,15 +8,15 @@ national monument
 national park  
 national recreation area  
 national wildlife refuge  
-national wildlife management area
+national wildlife management area  
 natural area    
-other/unknown    
+other  
    
 STATE
 
 forest reserve  
 natural area  
-other/unknown    
+other  
 state park  
 state forest  
 state historic site  
