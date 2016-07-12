@@ -16,6 +16,7 @@ preserve
 recreation area  
 scenic trail  
 state trust land  
+trail  
 waterfowl production area  
 wilderness area  
 wildlife refuge  
