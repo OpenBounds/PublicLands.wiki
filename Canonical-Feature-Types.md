@@ -8,9 +8,10 @@ national monument
 national park  
 national recreation area  
 national wildlife refuge  
-national wildlife management area  
+national wildlife management area
 natural area    
 other  
+unknown  
    
 STATE
 
@@ -21,4 +22,5 @@ state park
 state forest  
 state historic site  
 state wildlife refuge  
-state wildlife management area    
+state wildlife management area  
+unknown    
