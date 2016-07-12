@@ -1,6 +1,6 @@
 FEDERAL 
 
-international boundary  
+international boundary region    
 military installation  
 national historic site    
 national monument  
