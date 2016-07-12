@@ -19,5 +19,6 @@ natural area
 other  
 state park  
 state forest  
+state historic site  
 state wildlife refuge  
 state wildlife management area    
