@@ -1,0 +1,19 @@
+FEDERAL 
+FEDERAL
+
+military installation  
+national historic site    
+national monument  
+national park  
+national recreation area
+national wildlife refuge
+national   
+other  
+   
+STATE
+
+other  
+state park  
+state forest  
+state wildlife refuge  
+state wildlife management area    
