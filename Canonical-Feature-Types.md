@@ -1,5 +1,5 @@
-FEDERAL   
-
+beach  (as in state beach)
+ecological reserve   
 fish hatchery  
 forest reserve  
 international boundary region    
@@ -11,6 +11,7 @@ historic site
 monument  
 natural area  
 park  
+preserve  
 recreation area  
 scenic trail  
 state trust land  
