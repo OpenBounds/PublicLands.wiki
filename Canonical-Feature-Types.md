@@ -18,6 +18,7 @@ reserve
 scenic trail  
 state trust land  
 trail  
+undesignated  
 waterfowl production area  
 wilderness area  
 wildlife refuge  
