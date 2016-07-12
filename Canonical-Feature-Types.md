@@ -9,6 +9,7 @@ forest
 grassland  
 historic site    
 monument  
+natural area  
 park  
 recreation area  
 wildlife refuge  
