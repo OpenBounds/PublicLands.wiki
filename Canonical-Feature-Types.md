@@ -26,6 +26,7 @@ waterfowl production area
 wilderness area  
 wildlife refuge  
 wildlife management area  
+wildlife sanctuary  
 natural area    
 other  
 wayside   
