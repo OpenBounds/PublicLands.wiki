@@ -18,8 +18,8 @@ recreation area
 recreation and conservation area  
 reserve  
 scenic trail  
-state trust land  
 trail  
+trust land  
 undesignated  
 unknown     
 waterfowl production area  
