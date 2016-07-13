@@ -27,4 +27,5 @@ wilderness area
 wildlife refuge  
 wildlife management area  
 natural area    
-other 
+other  
+wayside   
