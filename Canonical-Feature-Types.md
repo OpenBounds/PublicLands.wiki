@@ -15,6 +15,7 @@ open space
 park  
 preserve  
 recreation area  
+recreation and conservation area  
 reserve  
 scenic trail  
 state trust land  
