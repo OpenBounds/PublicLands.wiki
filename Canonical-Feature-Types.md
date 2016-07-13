@@ -1,4 +1,5 @@
-beach  (as in state beach)
+beach  (as in state beach)  
+cultural site  
 ecological reserve   
 fish hatchery  
 forest reserve  
