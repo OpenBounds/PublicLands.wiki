@@ -17,6 +17,7 @@ preserve
 recreation area  
 recreation and conservation area  
 reserve  
+sanctuary  
 scenic trail  
 trail  
 trust land  
