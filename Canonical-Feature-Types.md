@@ -8,6 +8,7 @@ military installation
 conservation area  
 forest  
 grassland  
+habitat area  
 historic site    
 monument  
 natural area  
