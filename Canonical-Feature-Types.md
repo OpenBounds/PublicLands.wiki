@@ -12,6 +12,7 @@ habitat area
 historic site    
 monument  
 natural area  
+natural resources management area  
 open space  
 park  
 preserve  
