@@ -1,4 +1,5 @@
-beach  (as in state beach)  
+aquatic management area  
+beach    
 cultural site  
 ecological reserve   
 fish hatchery  
