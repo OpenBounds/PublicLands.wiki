@@ -30,6 +30,7 @@ undesignated
 unknown     
 waterfowl production area  
 wayside   
+wild and scenic river  
 wilderness area  
 wildlife refuge  
 wildlife management area  
