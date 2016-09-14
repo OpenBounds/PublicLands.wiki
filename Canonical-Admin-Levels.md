@@ -1,3 +1,4 @@
-local
-state
-federal
+* local
+* county
+* state
+* federal
