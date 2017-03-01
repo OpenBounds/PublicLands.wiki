@@ -20,7 +20,7 @@ pip install shapely
 ```
 
 Download Cache
-CD back to src directory
+(CD back to src directory)
 ```
 mkdir generated
 DOWNLOAD_CACHE=cache python ./Processing/process.py sources/ generated
