@@ -3,7 +3,23 @@ Generating GeoJSON files from sources
 ```
 git submodule init
 git submodule update
+```
+
+To clear existing data (if you need to)
+```
 rm -rf generated/*
+```
+
+Install deps
+```
+cd Processing
+virtualenv env
+source env/bin/activate
+pip install -r requirements.txt
+```
+
+Download Cache
+```
 DOWNLOAD_CACHE=cache python ./Processing/process.py sources/ generated
 ```
 
