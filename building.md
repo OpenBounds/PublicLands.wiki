@@ -8,3 +8,7 @@ DOWNLOAD_CACHE=cache python ./Processing/process.py sources/ generated
 ```
 
 Generating tiles from GeoJSON
+```
+cd generated
+../Processing/vectorTiling.py ../tiles.mbtiles --catalog catalog.geojson
+```
