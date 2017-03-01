@@ -16,6 +16,7 @@ cd Processing
 virtualenv env
 source env/bin/activate
 pip install -r requirements.txt
+pip install shapely
 ```
 
 Download Cache
